@@ -10,3 +10,6 @@ make
 
 
 ls ./bin/libsiftgpu.so
+
+A demo on Linux
+http://www.cnblogs.com/gaoxiang12/p/5149067.html
