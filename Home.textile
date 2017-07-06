@@ -4,7 +4,7 @@ Install dependencies
 sudo apt install libglew-dev
 sudo apt install libdevil-dev
 
-cmake .
-make
+cmake .\n
+make\n
 
 ls ./bin/libsiftgpu.so
